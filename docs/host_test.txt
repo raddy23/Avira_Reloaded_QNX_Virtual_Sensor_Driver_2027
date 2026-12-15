@@ -1,0 +1,12 @@
+Linux container GCC host test; exit 0. Not QNX or Windows evidence.
+sequence,value,status
+0,20,OK
+1,21,OK
+2,22,OK
+3,23,OK
+4,-1,INVALID
+5,25,OK
+6,26,OK
+7,-1,INVALID
+8,28,OK
+9,29,OK
